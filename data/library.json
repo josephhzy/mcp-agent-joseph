@@ -1,0 +1,32 @@
+[
+  {
+    "title": "Sapiens",
+    "author": "Yuval Noah Harari",
+    "genre": "history",
+    "total_pages": 498,
+    "status": "completed",
+    "current_page": 498,
+    "rating": 5,
+    "added_at": "2026-05-01T09:00:00"
+  },
+  {
+    "title": "The Pragmatic Programmer",
+    "author": "Andrew Hunt and David Thomas",
+    "genre": "technology",
+    "total_pages": 352,
+    "status": "reading",
+    "current_page": 140,
+    "rating": null,
+    "added_at": "2026-05-20T21:30:00"
+  },
+  {
+    "title": "Dune",
+    "author": "Frank Herbert",
+    "genre": "sci-fi",
+    "total_pages": 412,
+    "status": "want-to-read",
+    "current_page": 0,
+    "rating": null,
+    "added_at": "2026-06-02T18:15:00"
+  }
+]
